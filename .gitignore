@@ -1,0 +1,36 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+
+# ---- Entornos virtuales ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Datos sensibles / locales ----
+# La cuenta cifrada vive en %LOCALAPPDATA%\Promogenshin, no en el repo,
+# pero por si acaso ignoramos cualquier copia local:
+*.dat
+key.bin
+account.dat
+.env
+secrets.*
+
+# ---- Caché / herramientas ----
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+
+# ---- SO ----
+Thumbs.db
+desktop.ini
+.DS_Store
