@@ -1,5 +1,6 @@
 customtkinter>=5.2.2
 requests>=2.31
 genshin>=1.0.0
+rsa>=4.9
 cryptography>=42.0
 keyring>=24.0
